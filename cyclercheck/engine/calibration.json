@@ -1,0 +1,415 @@
+{
+ "truncated_test": {
+  "buckets": {
+   "strong": {
+    "correct": 38,
+    "total": 38
+   },
+   "medium": {
+    "correct": 3,
+    "total": 9
+   }
+  },
+  "overall": {
+   "correct": 41,
+   "total": 47
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.7593,
+  "recall_n": 54
+ },
+ "incomplete_charge": {
+  "buckets": {
+   "strong": {
+    "correct": 55,
+    "total": 66
+   },
+   "medium": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "overall": {
+   "correct": 55,
+   "total": 70
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.9273,
+  "recall_n": 55
+ },
+ "capacity_outlier": {
+  "buckets": {
+   "strong": {
+    "correct": 53,
+    "total": 71
+   },
+   "medium": {
+    "correct": 4,
+    "total": 8
+   }
+  },
+  "overall": {
+   "correct": 57,
+   "total": 79
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.8545,
+  "recall_n": 55
+ },
+ "current_offset": {
+  "buckets": {
+   "strong": {
+    "correct": 18,
+    "total": 22
+   },
+   "medium": {
+    "correct": 4,
+    "total": 16
+   }
+  },
+  "overall": {
+   "correct": 22,
+   "total": 38
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.3929,
+  "recall_n": 56
+ },
+ "logging_gap": {
+  "buckets": {
+   "medium": {
+    "correct": 38,
+    "total": 49
+   }
+  },
+  "overall": {
+   "correct": 38,
+   "total": 49
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.717,
+  "recall_n": 53
+ },
+ "time_backwards": {
+  "buckets": {
+   "strong": {
+    "correct": 53,
+    "total": 86
+   }
+  },
+  "overall": {
+   "correct": 53,
+   "total": 86
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 1.0,
+  "recall_n": 53
+ },
+ "voltage_noise": {
+  "buckets": {
+   "strong": {
+    "correct": 51,
+    "total": 51
+   },
+   "medium": {
+    "correct": 5,
+    "total": 5
+   }
+  },
+  "overall": {
+   "correct": 56,
+   "total": 56
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 1.0,
+  "recall_n": 56
+ },
+ "resistance_step": {
+  "buckets": {
+   "strong": {
+    "correct": 24,
+    "total": 24
+   }
+  },
+  "overall": {
+   "correct": 24,
+   "total": 24
+  },
+  "sources": [
+   "HUST LFP holdout cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.4286,
+  "recall_n": 56
+ },
+ "ce_impossible": {
+  "buckets": {
+   "strong": {
+    "correct": 0,
+    "total": 187
+   },
+   "medium": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "overall": {
+   "correct": 0,
+   "total": 191
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants."
+ },
+ "counter_mismatch": {
+  "buckets": {
+   "strong": {
+    "correct": 0,
+    "total": 3
+   },
+   "medium": {
+    "correct": 0,
+    "total": 11
+   },
+   "weak": {
+    "correct": 0,
+    "total": 5
+   }
+  },
+  "overall": {
+   "correct": 0,
+   "total": 19
+  },
+  "sources": [
+   "HUST LFP holdout cells",
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants."
+ },
+ "temp_sensor_stuck": {
+  "buckets": {
+   "strong": {
+    "correct": 15,
+    "total": 24
+   }
+  },
+  "overall": {
+   "correct": 15,
+   "total": 24
+  },
+  "sources": [
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 1.0,
+  "recall_n": 18
+ },
+ "temp_spike": {
+  "buckets": {
+   "strong": {
+    "correct": 13,
+    "total": 16
+   },
+   "medium": {
+    "correct": 1,
+    "total": 11
+   }
+  },
+  "overall": {
+   "correct": 14,
+   "total": 27
+  },
+  "sources": [
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.8889,
+  "recall_n": 18
+ },
+ "temp_condition_shift": {
+  "buckets": {
+   "strong": {
+    "correct": 7,
+    "total": 31
+   }
+  },
+  "overall": {
+   "correct": 7,
+   "total": 31
+  },
+  "sources": [
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants.",
+  "recall": 0.5556,
+  "recall_n": 18
+ },
+ "capacity_recovery": {
+  "buckets": {
+   "strong": {
+    "correct": 0,
+    "total": 5
+   }
+  },
+  "overall": {
+   "correct": 0,
+   "total": 5
+  },
+  "sources": [
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants."
+ },
+ "overtemp": {
+  "buckets": {
+   "medium": {
+    "correct": 0,
+    "total": 3
+   }
+  },
+  "overall": {
+   "correct": 0,
+   "total": 3
+  },
+  "sources": [
+   "Stanford second-life cells"
+  ],
+  "basis": "Scored by planting known faults into real cycler files and checking each new finding against the plants."
+ },
+ "eol_reached": {
+  "buckets": {
+   "strong": {
+    "correct": 38,
+    "total": 38
+   }
+  },
+  "overall": {
+   "correct": 38,
+   "total": 38
+  },
+  "sources": [
+   "HUST LFP holdout cells"
+  ],
+  "basis": "Cycle where capacity crossed the threshold, against the dataset's own capacity series; right if within 1% of the cell's life."
+ },
+ "eol_projection": {
+  "buckets": {
+   "medium": {
+    "correct": 50,
+    "total": 114
+   }
+  },
+  "overall": {
+   "correct": 50,
+   "total": 114
+  },
+  "sources": [
+   "HUST LFP holdout cells"
+  ],
+  "basis": "Trend extension from 25, 50 and 75% of observed life; right if within 10% of the real crossing cycle."
+ },
+ "channel_stuck": {
+  "buckets": {
+   "strong": {
+    "correct": 3,
+    "total": 3
+   },
+   "medium": {
+    "correct": 17,
+    "total": 17
+   }
+  },
+  "overall": {
+   "correct": 20,
+   "total": 20
+  },
+  "sources": [
+   "NASA SMAP/MSL holdout channels",
+   "ESA OPS-SAT test segments"
+  ],
+  "basis": "Scored against engineer-labelled anomaly periods in real spacecraft telemetry."
+ },
+ "channel_range": {
+  "buckets": {
+   "strong": {
+    "correct": 61,
+    "total": 77
+   },
+   "medium": {
+    "correct": 1,
+    "total": 11
+   }
+  },
+  "overall": {
+   "correct": 62,
+   "total": 88
+  },
+  "sources": [
+   "NASA SMAP/MSL holdout channels",
+   "ESA OPS-SAT test segments"
+  ],
+  "basis": "Scored against engineer-labelled anomaly periods in real spacecraft telemetry."
+ },
+ "telemetry_anomaly": {
+  "buckets": {
+   "weak": {
+    "correct": 20,
+    "total": 38
+   }
+  },
+  "overall": {
+   "correct": 20,
+   "total": 38
+  },
+  "sources": [
+   "NASA SMAP/MSL holdout channels"
+  ],
+  "basis": "Scored against engineer-labelled anomaly periods in real spacecraft telemetry."
+ },
+ "run_anomaly": {
+  "buckets": {
+   "weak": {
+    "correct": 6,
+    "total": 15
+   }
+  },
+  "overall": {
+   "correct": 6,
+   "total": 15
+  },
+  "sources": [
+   "AURSAD UR3e screwdriving runs"
+  ],
+  "basis": "Scored against labelled faulty screwdriving runs."
+ }
+}

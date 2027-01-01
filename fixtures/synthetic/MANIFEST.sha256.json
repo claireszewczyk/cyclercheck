@@ -1,0 +1,21 @@
+{
+  "clean_arbin.csv": "00b473b2b171a853506273367f55518919d12d4c42f60b17ea2dfe4fba3a7598",
+  "clean_arbin.tsv": "e4072f85f0cc2817f20fa0c40a3ddb1b9f02712b5a5e66dcf35ab21e6dd3ed7f",
+  "clean_biologic.mpt": "eeff3ab60bef5836566276224be0d97b9862bf90d5b3c2c23a210ed52e0638e4",
+  "clean_generic_A.csv": "c88ae941aec576d16299b6d3a60497b77939bd0bf062145c40dcc99366029037",
+  "clean_generic_mA.csv": "828ce997a7a3562bf72cbedd6cb90ec527d417268c57c231f9f214d72bb7cb50",
+  "clean_maccor.txt": "dd9f46924251c9d09612de601a1ad1c4c6575ed5bf6823425ab3fddd08a2af09",
+  "fault_capacity_drop.csv": "c13a8906b39b85164fa1b09be714675185b04a2aa1ffa687a583c7be2413953e",
+  "fault_capacity_jump.csv": "af241fe8e05b6d22623c91d50a8c745de93fdf20edefd7601e9c10525d1306bc",
+  "fault_ce_over_100.csv": "400028ad7a9e8851ae8026d4888480e32044b8576d7f0cf5459a79317ed28aa9",
+  "fault_empty.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "fault_malformed.bin": "10fc3c51a152e90e5b90319b601d92ccf37290ef53c35ff92507687d8a911a08",
+  "fault_malformed.csv": "5e633a8b9fbae1430ac6c59f78881344e13b9ecbdfab456d26f746e6b1da786d",
+  "fault_missing_current.csv": "8c2352c03b05e90e3d6303155df48b35ddfe55fd3105255932430e78ab6f3e72",
+  "fault_negative_time.csv": "5d0e3b31bc8e9347bc82aa40186388e63622f2c211090fc1e8c48ce1017d4cf0",
+  "fault_rest_current_drift.csv": "ccecb519ef819a5a7d6dff07c3d375a8db5fc546910b5041aa18d966ed076861",
+  "fault_reversed_time.csv": "5f5afb2f2ed681fa4266062fb761397971c7c0f10390825526abac411cbf7a00",
+  "fault_skipped_cycle.csv": "54cab9d95d062eb562b1d36f06726fe944349c461c3ed4f9cba8147088ddc0ae",
+  "fault_voltage_millivolts.csv": "16e1072c5b4b144e75d6c43a519a1e6d511090c257f5f2ddf2886c7c877974b4",
+  "fault_voltage_spike.csv": "86c0502e74f1e0a83efa8899343d22222b4551b7de857a8f79a5bfb1de8f8d54"
+}
