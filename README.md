@@ -2,6 +2,8 @@
 
 Experimental version 0.2 for checking a single battery cycler export locally.
 
+Testing note: checks so far use synthetic files only. No real public dataset has been run yet.
+
 `cyclercheck` checks **one** battery cycler export on the local machine and reports data-quality problems with affected cycles, row ids, raw values, and a confidence rationale. Lab data never leaves the machine: the tool makes no network calls, spends nothing, and never writes to the input file.
 
 ## Install / run
